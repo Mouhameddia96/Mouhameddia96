@@ -1,17 +1,12 @@
 ## Hi there! 👋 I'm Mouhamed Dia
-👨‍💻 Data Analyst → Data Engineer | 🌍 Dallas-Fort Worth, TX
+👨‍💻 Data Analyst | 🌍 Dallas-Fort Worth, TX
 
 🎓 Education: Hunter College
-
-🚀 Currently building SQL-first data projects: Excel and Power BI dashboards, automated SQL jobs, Python pipelines, dbt and Databricks
 
 ⚡ Fun fact: I love Soccer, Travelling, and Food
 
 ### Skills
 SQL · Python · Microsoft Excel · Google Sheets · Tableau · BigQuery · Data Analysis
-
-### Learning now
-Power BI · dbt · Airflow · Databricks · AWS
 
 ### Connect with me
 
